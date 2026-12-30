@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Iv_wm
+Comment=A minimal XCB window manager
+Exec=/usr/local/bin/Iv_wm
+Type=XSession
